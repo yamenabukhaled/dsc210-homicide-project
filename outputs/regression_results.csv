@@ -1,0 +1,4 @@
+model,mae,rmse
+Baseline: training mean,6.714458644889093,8.774248282951788
+Simple: log2 GDP,6.78937005633453,8.779165680831364
+Multiple: GDP + unemployment + urban + male share + region,5.3770698392573415,9.204881360230159

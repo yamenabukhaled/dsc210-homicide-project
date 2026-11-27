@@ -1,0 +1,4 @@
+model,accuracy,sensitivity,specificity
+Majority class: always Not High,0.8361669242658424,0,1
+Naive Bayes A: economic predictors,0.6491499227202473,0.2641509433962264,0.7245841035120147
+Naive Bayes B: economic predictors + region,0.8191653786707882,0.5283018867924528,0.8761552680221811
